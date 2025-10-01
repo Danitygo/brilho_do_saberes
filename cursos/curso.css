@@ -1,0 +1,92 @@
+
+
+h1{
+    color: lightskyblue;
+    border: 3px solid red;
+}
+
+/* inicio da nav */
+nav{
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    gap: 10px;
+   
+}
+
+@media (min-width: 300px) and (max-width: 1023px){
+    nav img{
+        display: flex;
+        position: relative;
+        bottom: 230px;
+        left: 250px;
+        width: 200px;
+        height: 210px;
+    }
+}
+
+
+nav ul li a{
+    text-decoration: none;
+}
+
+nav ul li .cursos{
+
+    border-bottom: 2px solid red;
+}
+
+nav ul li ul li a:hover {
+    background-color: darkslategray;
+    padding: 3px 5px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+/* fim da nav */
+
+main{
+    width: 100%;
+    max-width: 1024px;
+    display: flex;
+    flex-flow: row wrap;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 0px;
+}
+
+main section {
+    max-width: 230px;
+    min-height: 210px;
+    border: 1px solid gray;
+    text-align: center;
+}
+
+
+main section img{
+    width: 230px;
+    height: 160px;
+}
+
+nav{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+/* roda pé */
+
+footer address{
+    background-color: brown;
+    text-align: center;
+    padding: 15px 0px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer address a{
+    text-decoration: none;
+    color: white;
+}
